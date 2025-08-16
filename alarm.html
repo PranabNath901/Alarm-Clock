@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALARM CLOCK</title>
+    <link rel="stylesheet" href="alarm.css">
+</head>
+<body>
+    <div class="container">
+        <h3 id="date"></h3>
+        <h3 id="time"></h3>
+        <div>
+            <h3><span class="alarm-emoji">⏰</span> Choose your timer</h3>
+
+            <select id="alarm-hour"></select>
+            <select id="alarm-minute"></select>
+            <select id="alarm-second"></select>
+        </div>
+        <button id="start"><span class="start-emoji">🚀</span> Start</button>
+        <button id="cancel"><span class="cancel-emoji">🛑</span> Cancel</button>
+        <img id="alarmGif" src="wake-up-waking-up.gif" alt="Alarm is ringing!" style="display: none; width: 150px; margin-top: 20px;" />
+    </div>
+    <script src="alarm.js"></script>
+</body>
+</html>
